@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Austine Otieno's personal portfolio in computer security, forensics and web development.">
+  <title>Austine Otieno Owiti | Cybersecurity & Web Development</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Austine home">AO<span>.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#home">Home</a><a href="#about">About</a><a href="#education">Education</a>
+        <a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#certificates">Certificates</a>
+        <a href="#services">Services</a><a href="#experience">Experience</a><a href="#interests">Interests</a><a href="#contact">Contact</a>
+      </div>
+      <button class="theme-toggle" id="themeToggle" aria-label="Switch colour theme">☀</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section container" id="home">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="status-dot"></span> COMPUTER SECURITY & FORENSICS STUDENT</p>
+        <h1>Hello, I'm <span>Austine Otieno Owiti.</span></h1>
+        <h2>Future Cybersecurity Specialist <span class="accent">|</span> Aspiring Web Developer</h2>
+        <p class="hero-text">I am a technology student interested in building useful web experiences, understanding computer networks and learning how to protect digital systems.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects">Explore my work <span>↗</span></a>
+          <a class="button secondary" href="cv.pdf" download>Download CV ↓</a>
+          <a class="button secondary" href="#contact">Contact me</a>
+        </div>
+        <div class="hero-meta"><span>Based in Kenya</span><span>·</span><span>Open to learning opportunities</span></div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <img class="profile-photo" src="images/profile.jpg" alt="Portrait of Austine Otieno Owiti">
+        <div class="floating-chip chip-top"> &lt;/&gt; HTML · CSS · JS</div>
+        <div class="floating-chip chip-bottom">⌁ Security · Networks</div>
+      </div>
+    </section>
+
+    <section class="section section-muted" id="about">
+      <div class="container two-column">
+        <div class="section-heading reveal"><p class="eyebrow">01 / ABOUT</p><h2>A little <span>about me.</span></h2></div>
+        <div class="section-content reveal">
+          <p>I am a Computer Security and Forensics student at Jaramogi Oginga Odinga University of Science and Technology (JOOUST). I enjoy learning how technology works, solving problems and developing practical skills in programming, networking and digital security.</p>
+          <p>My goal is to grow into a cybersecurity professional who helps people and organisations use technology safely and confidently.</p>
+          <a class="text-link" href="#contact">Let's connect <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="education">
+      <div class="section-heading reveal"><p class="eyebrow">02 / EDUCATION</p><h2>My learning <span>journey.</span></h2><p class="section-intro">The academic foundation behind my technology interests.</p></div>
+      <article class="timeline-card reveal">
+        <div class="timeline-mark"></div><div><span class="date-label">2025 — Expected 2029</span><h3>Jaramogi Oginga Odinga University of Science and Technology</h3><p class="card-subtitle">Bachelor's programme — Computer Security and Forensics</p><p>Building a foundation in computing, programming, computer networks and information security.</p></div>
+      </article>
+    </section>
+
+    <section class="section section-muted" id="skills">
+      <div class="container">
+        <div class="section-heading reveal"><p class="eyebrow">03 / SKILLS</p><h2>Tools I’m <span>learning.</span></h2><p class="section-intro">A growing set of practical and professional skills. Skill levels are not scored so I can keep improving honestly.</p></div>
+        <div class="skill-grid">
+          <article class="skill-card reveal"><div class="skill-icon">⌨</div><h3>Programming</h3><p>Python fundamentals, HTML, CSS and JavaScript practice.</p><div class="tag-list"><span>Python</span><span>HTML</span><span>CSS</span><span>JavaScript</span></div></article>
+          <article class="skill-card reveal"><div class="skill-icon">⌁</div><h3>Networking</h3><p>Learning network devices, protocols, addressing and network security concepts.</p><div class="tag-list"><span>TCP/IP</span><span>DNS</span><span>Routing</span><span>Networking</span></div></article>
+          <article class="skill-card reveal"><div class="skill-icon">◇</div><h3>Cybersecurity</h3><p>Developing knowledge of computer security, threats, controls and digital forensics.</p><div class="tag-list"><span>Security basics</span><span>Forensics</span><span>Risk awareness</span></div></article>
+          <article class="skill-card reveal"><div class="skill-icon">◎</div><h3>Professional</h3><p>Communication, teamwork, research and problem-solving.</p><div class="tag-list"><span>Communication</span><span>Teamwork</span><span>Research</span></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="projects">
+      <div class="section-heading reveal"><p class="eyebrow">04 / PROJECTS</p><h2>Selected <span>projects.</span></h2><p class="section-intro">Academic and practice work. Replace the sample descriptions and links with your finished work.</p></div>
+      <div class="filter-row reveal" role="group" aria-label="Filter projects">
+        <button class="filter-btn active" data-filter="all">All</button><button class="filter-btn" data-filter="web">Web development</button><button class="filter-btn" data-filter="systems">Systems design</button><button class="filter-btn" data-filter="security">Security</button>
+      </div>
+      <div class="project-grid" id="projectGrid">
+        <article class="project-card reveal" data-category="web"><div class="project-art art-web"><span>01</span><b>&lt;WEB /&gt;</b></div><div class="project-info"><p class="project-type">WEB DEVELOPMENT · PRACTICE</p><h3>Personal Portfolio Website</h3><p>A responsive personal website built with HTML, CSS and JavaScript to present skills, learning and projects.</p><a class="text-link" href="#contact">Project details available on request ↗</a></div></article>
+        <article class="project-card reveal" data-category="systems"><div class="project-art art-systems"><span>02</span><b>SYS. DESIGN</b></div><div class="project-info"><p class="project-type">SYSTEMS ANALYSIS · ACADEMIC</p><h3>Hospital System Design</h3><p>Academic design work exploring requirements, diagrams, data structures and a patient M-Pesa payment workflow.</p><a class="text-link" href="#contact">Project details available on request ↗</a></div></article>
+        <article class="project-card reveal" data-category="systems"><div class="project-art art-data"><span>03</span><b>DATA ↔</b></div><div class="project-info"><p class="project-type">DATABASE DESIGN · ACADEMIC</p><h3>Loan Management Data Model</h3><p>Practice in identifying entities, attributes, primary keys, foreign keys and normalising records.</p><a class="text-link" href="#contact">Project details available on request ↗</a></div></article>
+        <article class="project-card reveal" data-category="security"><div class="project-art art-security"><span>04</span><b>SECURITY</b></div><div class="project-info"><p class="project-type">CYBERSECURITY · LEARNING</p><h3>Network Security Studies</h3><p>Learning notes and exercises on threats, network protocols, access control and security practices.</p><a class="text-link" href="#contact">Project details available on request ↗</a></div></article>
+      </div>
+    </section>
+
+    <section class="section section-muted" id="certificates">
+      <div class="container two-column">
+        <div class="section-heading reveal"><p class="eyebrow">05 / CERTIFICATES</p><h2>Training & <span>certificates.</span></h2></div>
+        <div class="section-content reveal"><p>No professional certificates have been added yet. This section is ready for certificates, workshops and verified online training as you complete them.</p><div class="empty-note">Add certificate title · Issuing organisation · Year · Credential link</div></div>
+      </div>
+    </section>
+
+    <section class="section container" id="services">
+      <div class="section-heading reveal"><p class="eyebrow">06 / SERVICES</p><h2>Areas I’m building <span>experience in.</span></h2><p class="section-intro">These are learning and development interests, not claims of professional service experience.</p></div>
+      <div class="service-grid">
+        <article class="service-card reveal"><span>01</span><h3>Basic web development</h3><p>Creating simple, responsive pages with HTML and CSS, with JavaScript interactivity.</p></article>
+        <article class="service-card reveal"><span>02</span><h3>IT & networking support</h3><p>Building practical knowledge of computer setup, connectivity and network fundamentals.</p></article>
+        <article class="service-card reveal"><span>03</span><h3>Cybersecurity learning</h3><p>Exploring safe computing, security awareness and foundational security concepts.</p></article>
+      </div>
+    </section>
+
+    <section class="section section-muted" id="experience">
+      <div class="container two-column">
+        <div class="section-heading reveal"><p class="eyebrow">07 / EXPERIENCE</p><h2>Learning through <span>practice.</span></h2></div>
+        <div class="section-content reveal"><p>I am currently developing my experience through university coursework, independent coding practice and academic projects.</p><p>Internship, attachment, volunteering and employment details can be added here when available.</p></div>
+      </div>
+    </section>
+
+    <section class="section container" id="interests">
+      <div class="section-heading reveal"><p class="eyebrow">08 / INTERESTS</p><h2>What keeps me <span>curious.</span></h2></div>
+      <div class="interest-list reveal"><span>Cybersecurity</span><span>Digital forensics</span><span>Web development</span><span>Computer networks</span><span>Technology research</span><span>Problem solving</span></div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container contact-layout">
+        <div class="section-heading reveal"><p class="eyebrow">09 / CONTACT</p><h2>Let’s start a <span>conversation.</span></h2><p class="section-intro">Interested in a project, internship or learning opportunity? Send a message.</p>
+          <div class="contact-details"><p><span>Email</span><a id="emailLink" href="mailto:austinecantwell203@gmail.com">austinecantwell203@gmail.com</a></p>
+          <p><span>Phone / WhatsApp</span><a href="tel:+254746946008">0746 946 008 — Call</a> · <a href="https://wa.me/254746946008" target="_blank" rel="noopener">WhatsApp me</a></p>
+          <p><span>GitHub</span><a id="githubLink" href="https://github.com/austinecantwell203-pixel" target="_blank" rel="noopener">github.com/austinecantwell203-pixel</a></p>
+          <p><span>LinkedIn</span><a id="linkedinLink" href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn profile not added yet</a></p></div>
+        </div>
+        <form class="contact-form reveal" id="contactForm" novalidate>
+          <label for="name">Your name</label><input id="name" name="name" type="text" autocomplete="name" required minlength="2" placeholder="Enter your name">
+          <label for="email">Your email</label><input id="email" name="email" type="email" autocomplete="email" required placeholder="you@example.com">
+          <label for="subject">Subject</label><input id="subject" name="subject" type="text" required placeholder="What is this about?">
+          <label for="message">Message</label><textarea id="message" name="message" rows="5" required minlength="10" placeholder="Write your message..."></textarea>
+          <p class="form-message" id="formMessage" aria-live="polite"></p>
+          <button class="button primary" type="submit">Prepare email <span>↗</span></button>
+          <small class="form-note">This form validates your details and opens your email application. It does not send or store messages by itself.</small>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container footer-inner"><a class="brand" href="#home">AO<span>.</span></a><p>Designed and built by Austine Otieno · <span id="year"></span></p><a href="#home" class="text-link">Back to top ↑</a></div></footer>
+</body>
+</html>
